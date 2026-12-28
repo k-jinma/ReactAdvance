@@ -1,1 +1,0 @@
-export type Category = "drink" | "food" | "sweets"
